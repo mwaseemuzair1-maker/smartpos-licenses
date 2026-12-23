@@ -1,8 +1,10 @@
 {
-  "ZAKIR-001": {
-    "client": "Zakir Traders",
-    "status": "active",
-    "expiresAt": "2027-06-30",
-    "machineId": ""
+  "licenses": {
+    "3518e0488bf3df47990f1758b32072ad2e3f8263b0fa45ccb74be8e2972c1fee": {
+      "client": "Hafiz Traders",
+      "status": "active",
+      "expiresAt": "2027-06-30",
+      "machineId": ""
+    }
   }
 }

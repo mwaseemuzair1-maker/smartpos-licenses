@@ -8,3 +8,11 @@
     }
   }
 }
+{
+  "67ec5c568b1d58f79db2c5e03559a8105767d9c1b2895bc8b910572be79cdfb1": {
+    "client": "Zakir Bhai",
+    "status": "active",
+    "expiresAt": "2027-01-23",
+    "machineId": "6820838925dff1595340743662f880d7cdfdb2c61ce0b46be7a7bb2232ce154d"
+  }
+}
